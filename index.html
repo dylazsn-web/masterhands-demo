@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Masterhands Pizzería · Chillán</title>
+  <meta name="description" content="Masterhands Pizzería en Chillán. Pizzas, empanadas y postres con ambiente de videojuegos. Pida por WhatsApp.">
+  <meta name="theme-color" content="#f0e8db">
+  <meta property="og:title" content="Masterhands Pizzería · Chillán">
+  <meta property="og:description" content="Masterhands Pizzería en Chillán. Pizzas, empanadas y postres con ambiente de videojuegos. Pida por WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dylazsn-web.github.io/masterhands-demo/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./img/sabor-1.webp" as="image" type="image/webp" fetchpriority="high">
+  <style>html:root{--vermelho:#6b2fa0;--vermelho-press:#5a2786}</style>
+  <script type="module" crossorigin src="./assets/index-DMMYizn-.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BVuRd76u.css">
+<style id="carta-css">
+.carta{padding:clamp(24px,4vh,48px) 0 clamp(8px,3vh,32px);color:var(--tinta)}
+.carta__t{font-size:clamp(40px,4vw+8px,84px);margin:0 0 8px}
+.carta__nota{font-size:var(--t-body);color:var(--tinta-2);max-width:62ch;margin:0 0 28px}
+.carta__grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(280px,1fr);gap:clamp(24px,3vw,56px);align-items:start}
+.cg{margin:0 0 34px}.cg__t{font-family:var(--f-display);font-weight:700;font-size:clamp(22px,1.4vw+14px,34px);margin:0 0 6px;color:var(--vermelho)}
+.cg__n{margin:0 0 12px;font-size:15px;color:var(--tinta-2)}
+.cl{list-style:none;margin:0;padding:0;border-top:1.5px solid rgba(21,17,14,.16)}
+.cr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;padding:12px 0;border-bottom:1px solid rgba(21,17,14,.12);align-items:center}
+.cr__n{font-family:var(--f-text);font-weight:800;font-size:17px;margin:0}.cr__d,.cr__x{margin:2px 0 0;font-size:14.5px;color:var(--tinta-2);line-height:1.35}
+.cr__ops{display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.op{display:flex;align-items:center;gap:10px;justify-content:flex-end;font-size:14.5px}
+.op__l b{font-weight:800}.op__s{display:inline-flex;align-items:center;gap:2px;border:1.5px solid rgba(21,17,14,.25);border-radius:99px;background:rgba(255,255,255,.35)}
+.op__s button{width:34px;height:34px;border:0;background:none;font-size:20px;line-height:1;cursor:pointer;color:var(--tinta);border-radius:99px}
+.op__s button:hover{background:rgba(21,17,14,.08)}
+.op__q{min-width:22px;text-align:center;font-weight:800}
+.mh{margin:0 0 18px;padding:16px;border:1.5px dashed rgba(21,17,14,.35);border-radius:14px;background:rgba(255,255,255,.3)}
+.mh__t{margin:0 0 4px;font-family:var(--f-text);font-weight:800;font-size:18px}.mh__d{margin:0 0 12px;font-size:14.5px;color:var(--tinta-2)}
+.mh__f{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mh__f label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:700}
+.mh__f select{font:inherit;font-weight:500;padding:9px 8px;border-radius:10px;border:1.5px solid rgba(21,17,14,.25);background:#fff9ee;color:var(--tinta);min-width:0;width:100%}
+.mh__go{grid-column:1/-1;font:inherit;font-weight:800;padding:11px 14px;border-radius:99px;border:0;background:var(--tinta);color:var(--creme);cursor:pointer}
+.mh__go:hover{background:var(--vermelho)}
+.ped{position:sticky;top:18px;padding:20px;border-radius:var(--radius);background:var(--kraft);color:var(--kraft-tinta)}
+.ped__t{font-family:var(--f-display);font-weight:700;font-size:26px;margin:0 0 10px}
+.ped__l{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-direction:column;gap:8px;font-size:15px}
+.ped__l li{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.ped__l .ped__vacio{opacity:.75}
+.ped__l button{border:0;background:none;color:inherit;text-decoration:underline;cursor:pointer;font:inherit;font-size:13px;flex:none}
+.ped__m{border:0;margin:0 0 10px;padding:0;display:flex;flex-direction:column;gap:6px;font-size:15px}.ped__m legend{font-weight:800;margin-bottom:4px;padding:0}
+.ped__tot{margin:6px 0 2px;font-weight:800;font-size:17px}.ped__nt{margin:0 0 14px;font-size:13.5px;min-height:1em}
+.ped__go{display:inline-flex}.ped__go[aria-disabled="true"]{opacity:.5;pointer-events:none}
+.ped__av{margin:12px 0 0;font-size:13px;font-weight:700}
+.cres blockquote{margin:0 0 14px;padding:0 0 0 14px;border-left:3px solid var(--vermelho)}.cres blockquote p{margin:0 0 4px;font-family:var(--f-serif);font-style:italic;font-size:18px;line-height:1.35}.cres cite{font-size:13px;color:var(--tinta-2);font-style:normal}
+@media (max-width:759px),(max-aspect-ratio:4/5){.carta__grid{grid-template-columns:minmax(0,1fr)}.ped{position:static}.mh__f{grid-template-columns:1fr}.cr{grid-template-columns:1fr}.cr__ops{align-items:stretch}.op{justify-content:space-between}}
+</style></head>
+<body class="is-loading">
+  <a class="skip" href="#pedido" data-go="pedido" data-focus=".opt__link">Ir al pedido</a>
+
+  <header class="nav" data-theme="claro">
+    <nav class="nav__links" aria-label="Secciones">
+      <a class="lnk" href="#cardapio" data-go="cardapio" data-focus=".flavor__cta">Menú</a>
+      <a class="lnk" href="#forno" data-go="forno">Horno</a>
+      <a class="lnk" href="#carta">Carta</a>
+      <a class="lnk" href="#pedido" data-go="pedido" data-focus=".opt__link">Pedir</a>
+    </nav>
+    <p class="nav__hours">Atendiendo martes a domingo · horario abajo</p>
+  </header>
+
+  <main>
+    <!-- El escenario: un solo pin, del hero a la tarjeta de pedido. La pizza atraviesa todas las escenas. -->
+    <section class="film" id="topo" aria-label="Masterhands Pizzería: del horno a la caja">
+      <div class="stage">
+        <div class="stage__bg" aria-hidden="true"></div>
+
+        <!-- capas de atrás: la palabra, los nombres de los sabores y la ventana (horno, masa, caja) -->
+        <h1 class="word" data-rise><span class="word__in">MASTERHANDS</span></h1>
+
+        <div class="names" aria-hidden="true">
+          <p class="name" data-rise data-i="0"><span class="name__in">Napolitana</span></p>
+        </div>
+
+        <div class="win" aria-hidden="true">
+          <div class="win__layer win__layer--forno"><img src="./img/forno.webp" alt="" width="1600" height="1067" decoding="async"></div>
+          <div class="win__layer win__layer--massa"><img src="./img/massa.webp" alt="" width="1600" height="1067" decoding="async"></div>
+          <div class="win__layer win__layer--kraft"></div>
+          <div class="win__layer win__layer--caixa"><img src="./img/caixa-base.webp" alt="" width="1200" height="1200" decoding="async"></div>
+          <i class="win__lip"></i>
+        </div>
+
+        <!-- la pizza: entera, en porciones y en el plato giratorio del menú -->
+        <div class="pz" aria-hidden="true">
+          <i class="pz__shadow"></i>
+          <div class="pz__body">
+            <img class="pz__whole" src="./img/sabor-1.webp" alt="" width="1400" height="1400" decoding="async">
+            <div class="pz__slices"></div>
+            <div class="pz__cuts"><i></i><i></i><i></i><i></i></div>
+            <i class="pz__fire"></i>
+          </div>
+        </div>
+
+        <div class="platter" aria-hidden="true">
+          <div class="plate"><i class="plate__shadow"></i><img src="./img/sabor-1.webp" alt="" width="1400" height="1400" decoding="async"></div>
+        </div>
+
+        <!-- capas del frente: la tapa de la caja y la tarjeta de pedido -->
+        <div class="lid" aria-hidden="true">
+          <div class="lid__flap">
+            <div class="lid__face lid__face--out"><span class="stamp">MASTERHANDS</span><i class="lid__shade"></i></div>
+            <div class="lid__face lid__face--in"><i class="lid__shade"></i></div>
+          </div>
+        </div>
+
+        <!-- textos de cada escena (entran y salen por hito) -->
+        <div class="loader" aria-hidden="true">
+          <p class="loader__count"><span class="loader__num" data-to="100">0</span>&nbsp;%</p>
+          <p class="loader__cap">calentando el horno</p>
+        </div>
+
+        <div class="hero">
+          <p class="hero__left side">Pizzería en Chillán<br>con ambiente<br>de videojuegos.</p>
+          <p class="hero__right side">Retiro, delivery<br>y consumo en el local<br><a class="lnk" href="https://wa.me/56928093375?text=Hola%20Masterhands%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">Pida por WhatsApp</a></p>
+          <div class="cta-row"><a class="btn hero__cta" href="#pedido" data-go="pedido"><span class="btn__pill">Hacer pedido</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+        </div>
+
+        <div class="corte">
+          <h2 class="corte__title title">Hecha para<br>compartir.</h2>
+          <p class="corte__text side">Pizzas, empanadas y postres en Av. Alonso de Ercilla 4023.</p>
+        </div>
+
+        <section class="menu" id="cardapio" aria-label="Menú">
+          <h2 class="sr-only">Menú: nuestra pizza</h2>
+          
+          <ol class="menu__list">
+            <li class="flavor" data-i="0">
+              <h3 class="sr-only">Super Napolitana</h3>
+              
+              <p class="flavor__desc side">Ingredientes a confirmar por WhatsApp.</p>
+              
+              <div class="cta-row"><a class="btn flavor__cta" href="https://wa.me/56928093375?text=Hola%20Masterhands%2C%20quiero%20pedir%20una%20pizza%20Super%20Napolitana%20para%20delivery." target="_blank" rel="noopener"><span class="btn__pill">Pedir Super Napolitana</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a></div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="forno" id="forno" aria-label="Horno">
+          <h2 class="forno__title title">Directo<br><em>del horno.</em></h2>
+          <p class="forno__text side">Vea algunos de nuestros productos y pida la carta completa por WhatsApp.</p>
+        </section>
+
+        <section class="massa" aria-label="Masa">
+          <h2 class="massa__num" data-rise><span class="massa__in">Pizza</span></h2>
+          <p class="massa__cap">hecha en Chillán</p>
+          <p class="massa__glass">Pizzas, empanadas y postres.</p>
+        </section>
+
+        <section class="order" id="pedido" aria-label="Pedido">
+          <div class="order__card">
+            <div class="order__head">
+              <span class="stamp order__stamp" aria-hidden="true">MASTERHANDS</span>
+              <h2 class="order__title title">¿Cómo prefiere<br>su pedido?</h2>
+            </div>
+            <ul class="order__opts">
+              <li class="opt">
+                <a class="opt__link" href="https://wa.me/56928093375?text=Hola%20Masterhands%2C%20quiero%20pedir%20una%20pizza%20para%20delivery." target="_blank" rel="noopener">
+                  <span class="opt__name">Delivery</span>
+                  <span class="opt__desc">Escríbanos su pedido y su dirección por WhatsApp.</span>
+                  <span class="opt__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+                </a>
+              </li>
+              <li class="opt">
+                <a class="opt__link" href="https://wa.me/56928093375?text=Hola%20Masterhands%2C%20quiero%20pedir%20una%20pizza%20para%20retirar%20en%20el%20local." target="_blank" rel="noopener">
+                  <span class="opt__name">Para llevar</span>
+                  <span class="opt__desc">Pida por WhatsApp y retírelo en Alonso de Ercilla 4023, local 4.</span>
+                  <span class="opt__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+                </a>
+              </li>
+              <li class="opt" id="reservas">
+                <a class="opt__link" href="https://wa.me/56928093375?text=Hola%20Masterhands%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">
+                  <span class="opt__name">Pedir por WhatsApp</span>
+                  <span class="opt__desc">Elija algunos productos y pida la carta completa por WhatsApp.</span>
+                  <span class="opt__go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </section>
+        <i class="stage__dim" aria-hidden="true"></i>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página: el espejo del hero. La palabra crece detrás de las colinas del grabado. -->
+  <footer class="rodape">
+    <div class="rodape__tear" aria-hidden="true"></div>
+    <div class="rodape__top">
+      <p class="rodape__lead title">Elija su pizza<br>y pida por WhatsApp.</p>
+      <a class="btn rodape__cta" href="#pedido" data-go="pedido"><span class="btn__pill">Hacer pedido</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+    
+    <section class="carta" id="carta" aria-labelledby="carta-t">
+      <h2 class="carta__t title" id="carta-t">Algunos de nuestros productos</h2>
+      <p class="carta__nota">Una selección de lo que ofrece el local. Pida la carta completa por WhatsApp. Precio a confirmar por WhatsApp: el local informa el valor final.</p>
+      <div class="carta__grid">
+        <div class="carta__lista">
+      <section class="cg" aria-labelledby="cg-pizzas">
+        <h3 class="cg__t" id="cg-pizzas">Pizzas</h3>
+        
+        
+        <ul class="cl">
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Super Napolitana</h4></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o0" data-gr="pizzas" data-n="Super Napolitana" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Super Napolitana ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Super Napolitana ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Pizza mediana a elección</h4><p class="cr__d">Sabor a confirmar por WhatsApp.</p></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o1" data-gr="pizzas" data-n="Pizza mediana a elección" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Pizza mediana a elección ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Pizza mediana a elección ">+</button></span>
+            </div>
+          </div>
+        </li>
+        </ul>
+      </section>
+      <section class="cg" aria-labelledby="cg-emp">
+        <h3 class="cg__t" id="cg-emp">Empanadas</h3>
+        
+        
+        <ul class="cl">
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Empanadas de queso</h4></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o2" data-gr="emp" data-n="Empanadas de queso" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Empanadas de queso ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Empanadas de queso ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Empanadas de camarón queso</h4></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o3" data-gr="emp" data-n="Empanadas de camarón queso" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Empanadas de camarón queso ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Empanadas de camarón queso ">+</button></span>
+            </div>
+          </div>
+        </li>
+        </ul>
+      </section>
+      <section class="cg" aria-labelledby="cg-postres">
+        <h3 class="cg__t" id="cg-postres">Postres y bebidas</h3>
+        
+        
+        <ul class="cl">
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Mousse de chocolate Nuss</h4></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o4" data-gr="postres" data-n="Mousse de chocolate Nuss" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Mousse de chocolate Nuss ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Mousse de chocolate Nuss ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Flan de vainilla</h4></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o5" data-gr="postres" data-n="Flan de vainilla" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Flan de vainilla ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Flan de vainilla ">+</button></span>
+            </div>
+          </div>
+        </li>
+        <li class="cr">
+          <div class="cr__txt"><h4 class="cr__n">Jugo natural de piña o frutilla</h4></div>
+          <div class="cr__ops">
+            <div class="op" data-id="o6" data-gr="postres" data-n="Jugo natural de piña o frutilla" data-t="" data-v="">
+              <span class="op__l"><b>Precio a confirmar por WhatsApp</b></span>
+              <span class="op__s"><button type="button" class="op__m" aria-label="Quitar Jugo natural de piña o frutilla ">−</button><output class="op__q">0</output><button type="button" class="op__p" aria-label="Agregar Jugo natural de piña o frutilla ">+</button></span>
+            </div>
+          </div>
+        </li>
+        </ul>
+      </section>
+        </div>
+        <aside class="ped" id="carta-pedido" aria-label="Su pedido">
+          <h3 class="ped__t">Su pedido</h3>
+          <ul class="ped__l" id="ped-l"><li class="ped__vacio">Aún no agrega nada. Use + en la carta.</li></ul>
+          <fieldset class="ped__m"><legend>¿Cómo lo quiere?</legend>
+            <label><input type="radio" name="modo" value="retiro" data-txt="Lo retiro en el local (Av. Alonso de Ercilla 4023, local 4)." checked> Para retirar</label>
+            <label><input type="radio" name="modo" value="delivery" data-txt="Delivery: le escribo mi dirección por este chat."> Delivery</label>
+            <label><input type="radio" name="modo" value="local" data-txt="Lo consumo en el local."> Consumo en el local</label>
+          </fieldset>
+          <p class="ped__tot" id="ped-tot"></p>
+          <p class="ped__nt" id="ped-nt"></p>
+          <a class="btn ped__go" id="ped-go" href="#carta-pedido" aria-disabled="true"><span class="btn__pill">Enviar pedido por WhatsApp</span><span class="btn__dot" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span></a>
+          
+        </aside>
+      </div>
+    </section>
+    <div class="rodape__info">
+      <p><span class="rodape__k">Horario</span>Martes a jueves: 18:00 a 21:30. Viernes y sábado: 13:00 a 15:00 y 18:00 a 22:30. Domingo: 13:00 a 15:00 y 18:00 a 21:30. Lunes sin atención.</p>
+      <p><span class="rodape__k">Dirección</span>Av. Alonso de Ercilla 4023, local 4, Chillán</p>
+      <p><span class="rodape__k">Pedidos</span><a class="lnk" href="https://wa.me/56928093375?text=Hola%20Masterhands%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">+56 9 2809 3375</a></p>
+      <p><span class="rodape__k">Síganos</span><a class="lnk" href="https://www.instagram.com/masterhands_pizzeria/" target="_blank" rel="noopener">Instagram</a><span class="rodape__sep" aria-hidden="true">·</span><a class="lnk" href="https://wa.me/56928093375?text=Hola%20Masterhands%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">WhatsApp</a></p>
+    </div>
+    <div class="rodape__scene">
+      <p class="rodape__word" data-rise aria-hidden="true"><span class="rodape__in">MASTERHANDS</span></p>
+      <img class="rodape__land" src="./img/gravura.webp" alt="Grabado de campos de trigo, plantas de tomate y una casa con horno de leña" width="2000" height="900" loading="lazy" decoding="async">
+    </div>
+    <div class="rodape__end">
+      <p>© 2026 Masterhands Pizzería · Foto de pizza ilustrativa</p>
+      <a class="lnk" href="#topo" data-go="topo">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+<script id="carta-js">(()=>{
+const D={"wa":"56928093375","saludo":"Masterhands","nombre":"Masterhands Pizzería","grupos":[{"id":"pizzas","items":[{"n":"Super Napolitana","opts":[{"id":"o0","t":"","v":null}]},{"n":"Pizza mediana a elección","opts":[{"id":"o1","t":"","v":null}]}]},{"id":"emp","items":[{"n":"Empanadas de queso","opts":[{"id":"o2","t":"","v":null}]},{"n":"Empanadas de camarón queso","opts":[{"id":"o3","t":"","v":null}]}]},{"id":"postres","items":[{"n":"Mousse de chocolate Nuss","opts":[{"id":"o4","t":"","v":null}]},{"n":"Flan de vainilla","opts":[{"id":"o5","t":"","v":null}]},{"n":"Jugo natural de piña o frutilla","opts":[{"id":"o6","t":"","v":null}]}]}],"mitad":null};
+const $=(s,r=document)=>r.querySelector(s);const $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const clp=v=>'$'+String(v).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+const q={};const halves=[];
+const lines=()=>{const L=[];$$('.op').forEach(o=>{const k=q[o.dataset.id]||0;if(k>0)L.push({k,txt:o.dataset.n+(o.dataset.t?' '+o.dataset.t.toLowerCase():''),v:o.dataset.v===''?null:+o.dataset.v,id:o.dataset.id});});
+ halves.forEach((h,i)=>L.push({k:1,txt:'Mitad y mitad '+h.t.toLowerCase()+': '+h.a+' + '+h.b,v:null,half:i}));return L;};
+function render(){
+ $$('.op').forEach(o=>{$('.op__q',o).textContent=q[o.dataset.id]||0;});
+ const L=lines();const ul=$('#ped-l');
+ ul.innerHTML=L.length?'':'<li class="ped__vacio">Aún no agrega nada. Use + en la carta.</li>';
+ L.forEach(l=>{const li=document.createElement('li');const sp=document.createElement('span');sp.textContent=(l.half!=null?'':l.k+' × ')+l.txt+(l.v!=null?' · '+clp(l.v*l.k):' · precio a confirmar');li.appendChild(sp);
+  const b=document.createElement('button');b.type='button';b.textContent='Quitar';b.addEventListener('click',()=>{if(l.half!=null){halves.splice(l.half,1);}else q[l.id]=0;render();});li.appendChild(b);ul.appendChild(li);});
+ const priced=L.filter(l=>l.v!=null);const unp=L.filter(l=>l.v==null);const tot=priced.reduce((s,l)=>s+l.v*l.k,0);
+ $('#ped-tot').textContent=L.length?(priced.length?'Total de referencia: '+clp(tot):'Total: a confirmar por WhatsApp'):'';
+ $('#ped-nt').textContent=L.length?(unp.length?(priced.length?'No incluye lo que dice «precio a confirmar». ':'')+'El local confirma el valor final.':'El local confirma el valor final.'):'';
+ const modo=$('input[name=modo]:checked');
+ const go=$('#ped-go');
+ if(!L.length){go.setAttribute('aria-disabled','true');go.href='#carta-pedido';go.removeAttribute('target');return;}
+ let t='Hola '+D.saludo+', quiero hacer este pedido:\n';
+ L.forEach(l=>{t+='- '+(l.half!=null?'':l.k+' x ')+l.txt+(l.v!=null?' ('+clp(l.v*l.k)+')':' (precio a confirmar)')+'\n';});
+ t+=(priced.length?'Total de referencia: '+clp(tot)+(unp.length?' más lo que está a confirmar':'')+'\n':'Total: a confirmar\n');
+ t+=modo?modo.dataset.txt+'\n':'';
+ t+='¿Me confirma el valor final?';
+ go.href='https://wa.me/'+D.wa+'?text='+encodeURIComponent(t);go.target='_blank';go.rel='noopener';go.removeAttribute('aria-disabled');
+}
+$$('.op').forEach(o=>{$('.op__p',o).addEventListener('click',()=>{q[o.dataset.id]=(q[o.dataset.id]||0)+1;render();});$('.op__m',o).addEventListener('click',()=>{q[o.dataset.id]=Math.max(0,(q[o.dataset.id]||0)-1);render();});});
+$$('input[name=modo]').forEach(r=>r.addEventListener('change',render));
+if(D.mitad){const g=D.grupos.find(x=>x.id===D.mitad.grupo);const names=g.items.filter(i=>!/mes/i.test(i.n)||D.mitad.conMes).map(i=>i.n);
+ ['#mh-a','#mh-b'].forEach(s=>{$(s).innerHTML=names.map(n=>'<option>'+n+'</option>').join('');});$('#mh-b').selectedIndex=Math.min(1,names.length-1);
+ $('#mh-add').addEventListener('click',()=>{const a=$('#mh-a').value,b=$('#mh-b').value;if(a===b){$('#ped-nt').textContent='Elija dos sabores distintos.';return;}halves.push({t:$('#mh-t').value,a,b});render();});}
+$$('a[href="#carta"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const y=$('#carta').getBoundingClientRect().top+scrollY-12;scrollTo({top:y,behavior:'smooth'});}));
+render();})();</script></body>
+</html>
